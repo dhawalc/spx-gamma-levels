@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08",
+  "symbol": "SPX",
+  "spot": 7222.54,
+  "net_gex_dollars": -76383802836.11496,
+  "zero_gamma_flip": 7384.929407282955,
+  "call_wall": 7600.0,
+  "put_wall": 7000.0,
+  "vol_trigger": 7350.492639535958,
+  "abs_gamma_strike": 7000.0,
+  "gamma_regime": "negative",
+  "oi_settle_date": "2026-12-07",
+  "contracts_analyzed": 22264
+}
