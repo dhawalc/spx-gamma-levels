@@ -1,4 +1,6 @@
-# SPX Dealer Gamma Levels: Open Dataset
+# SPX Dealer Gamma Levels: Open Dataset (archived)
+
+> **This dataset is no longer updated (last update December 11, 2026).** Daily SPX gamma levels now live at https://squawkflow.com/data under CC BY-NC 4.0 (personal, non-commercial use) from December 11, 2026. Files already in this repository stay under CC BY 4.0.
 
 Daily dealer gamma exposure levels for the S&P 500 index (SPX), computed from
 the full options chain and published as CSV and JSON.
@@ -130,10 +132,10 @@ indexes the full corpus, and every page is available as markdown by appending
 
 ## Licence
 
-Data is released under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it freely,
-including commercially. Please attribute **SquawkFlow
-(https://squawkflow.com)** and link back.
+The files in this repository, up to the last update on December 11, 2026, were
+released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and stay
+under it. Please attribute **SquawkFlow (https://squawkflow.com)** and link back.
+Data published at squawkflow.com from December 11, 2026 is CC BY-NC 4.0.
 
 Levels are recomputed every session. A number without its date is wrong within
 a day, so cite the date alongside the value.
